@@ -24,7 +24,7 @@ Sou desenvolvedor full stack de **Fortaleza** e curso **Análise e Desenvolvimen
 - 🔭 Hoje estou mergulhando em **C# / .NET / Blazor** e **Clean Architecture**
 - 🌱 Estudando **microsserviços** e **IA** aplicada ao dia a dia
 - 🗺️ Curto mapas interativos, apps mobile e interfaces retrô
-- ⚡ Fun fact: meu [portfólio](https://beautiful-fudge-a3b934.netlify.app) parece um Macintosh clássico 🖥️
+- ⚡ Fun fact: meu [portfólio](https://apresentando-eu.vercel.app/) parece um Macintosh clássico 🖥️
 
 <br clear="right"/>
 <br/>
